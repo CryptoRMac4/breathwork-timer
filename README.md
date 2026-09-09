@@ -22,6 +22,8 @@ Other touches: a soft 432 Hz chime on each phase (optional), mobile vibration cu
 
 We are [Liquid Breathwork](https://www.liquidbreathwork.com), a Breathwork education company in Phoenix, Arizona. We teach a surrender-based, relaxation-focused style of Breathwork (no forced catharsis), and we kept wishing there were a clean, free pacer to point students toward. So we made one and open-sourced it.
 
+Want the written version of each pattern? We keep free, plain-language guides to box breathing, 4-7-8, coherent breathing, diaphragmatic breathing, and the physiological sigh at [Breath Techniques](https://www.breathtechniques.com), including how each one works and when to reach for it.
+
 If you want to go deeper, we run live classes across Arizona and Lake Tahoe and a [Breathwork facilitator training](https://www.liquidbreathwork.com/liquid-breathwork-training/) for people who want to guide this work themselves.
 
 ## Use it on your own site
@@ -49,4 +51,4 @@ Issues and pull requests are welcome. New evidence-based patterns, accessibility
 
 ---
 
-Made with care by [Liquid Breathwork](https://www.liquidbreathwork.com).
+Made with care by [Liquid Breathwork](https://www.liquidbreathwork.com). More breathing guides at [Breath Techniques](https://www.breathtechniques.com).
